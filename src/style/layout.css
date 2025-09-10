@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Manrope", sans-serif;
+    font-weight: 800;
+}
+body{
+    height: 100vh;
+}
+#root{
+    width: 100%;
+    height: inherit;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Card{
+    width: clamp(20em,90%,36em);
+    height: clamp(18em,40%,20em);
+    height: auto;
+    padding: 1.4em 1em;
+}
+.intro{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.6em;
+    width: 60%;
+    margin: 1em auto;
+}
+
+@media screen and (min-width:60em) {
+    .Card{
+        height: auto;
+        padding-bottom: 2em;
+    }
+}

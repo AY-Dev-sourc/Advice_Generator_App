@@ -1,0 +1,33 @@
+:root{
+    /* **Colors** */
+    /* **Primary** */
+    --Blue200: hsl(193, 38%, 86%);
+    --Green300: hsl(150, 100%, 66%);
+    /* **Neutral** */
+    --Blue600: hsl(217, 19%, 38%);
+    --Blue900: hsl(217, 19%, 24%);
+    --Blue950: hsl(218, 23%, 16%);
+}
+
+button:hover{
+    box-shadow: 1px 1px 6px var(--Green300),
+                1px -1px 6px var(--Green300),
+                -1px -1px 6px var(--Green300),
+                -1px 1px 6px var(--Green300);
+}
+
+.icon .mobile {
+    display: none;
+}
+.icon .desktop {
+    display: block;
+}
+
+@media (max-width: 50em) {
+    .icon .mobile {
+        display: block;
+    }
+    .icon .desktop {
+        display: none;
+    }
+}
